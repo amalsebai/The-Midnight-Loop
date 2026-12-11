@@ -1,0 +1,165 @@
+/* ============================================================
+   The Midnight Loop - linked style sheet (Chapter 31: CSS)
+   Linked in MidnightLoopApp with:
+       scene.getStylesheets().add("midnightloop/style.css");
+   #id      -> styles one control that has setId("id")
+   .class   -> styles every control that has getStyleClass().add("class")
+   ============================================================ */
+
+/* ---------- whole screens ---------- */
+.screen {
+    -fx-background-color: #05060f;
+}
+.screen .label,
+.screen .check-box,
+.screen .radio-button,
+.screen .hyperlink {
+    -fx-text-fill: #e8e2ff;
+    -fx-font-size: 15px;
+}
+
+.screen-title {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.form-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+/* ---------- cards (boxes with a purple border) ---------- */
+.card {
+    -fx-background-color: #14162a;
+    -fx-background-radius: 18;
+    -fx-border-color: #8a5cff;
+    -fx-border-width: 2;
+    -fx-border-radius: 18;
+    -fx-padding: 26;
+}
+
+/* ---------- text fields ---------- */
+.field {
+    -fx-background-color: #1b1e2e;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #8b8fa8;
+    -fx-font-size: 15px;
+    -fx-background-radius: 10;
+    -fx-border-color: #3a3560;
+    -fx-border-radius: 10;
+    -fx-padding: 9 12 9 12;
+}
+.field:focused {
+    -fx-border-color: #8a5cff;
+}
+
+/* ---------- buttons ---------- */
+.main-button {
+    -fx-background-color: #8a5cff;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 22;
+    -fx-padding: 9 28 9 28;
+    -fx-cursor: hand;
+}
+.main-button:hover {
+    -fx-background-color: #a07cff;
+}
+
+.second-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #d8d0ff;
+    -fx-font-size: 15px;
+    -fx-border-color: #8a5cff;
+    -fx-border-radius: 22;
+    -fx-background-radius: 22;
+    -fx-padding: 8 24 8 24;
+    -fx-cursor: hand;
+}
+.second-button:hover {
+    -fx-background-color: #24264a;
+}
+
+/* ---------- small texts ---------- */
+.error {
+    -fx-text-fill: #ff8fa3;
+    -fx-font-size: 13px;
+}
+.screen .error {
+    -fx-text-fill: #ff8fa3;
+    -fx-font-size: 13px;
+}
+.screen .hint {
+    -fx-text-fill: #8b8fa8;
+    -fx-font-size: 13px;
+}
+.screen .info-label {
+    -fx-text-fill: #8b8fa8;
+}
+.screen .info-value {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ---------- logo ---------- */
+#logoText {
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, #8a5cff, 22, 0.5, 0, 0);
+}
+#tagline {
+    -fx-font-size: 16px;
+    -fx-text-fill: #a98bff;
+}
+
+/* ---------- one-off ids ---------- */
+#link {
+    -fx-text-fill: #a98bff;
+    -fx-border-color: transparent;
+}
+#welcome .label {
+    -fx-text-fill: #d8d0ff;
+    -fx-font-size: 16px;
+}
+#bigStat {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f3d36b;
+}
+#savedText {
+    -fx-text-fill: #3ddc84;
+}
+#tutorialTitle {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+#tutorialText {
+    -fx-font-size: 18px;
+    -fx-text-fill: #e8e2ff;
+    -fx-line-spacing: 4;
+}
+
+/* ---------- score list ---------- */
+#scoreList {
+    -fx-background-color: #14162a;
+    -fx-control-inner-background: #14162a;
+    -fx-font-size: 15px;
+    -fx-border-color: #8a5cff;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+/* ---------- menu bar ---------- */
+#menuBar {
+    -fx-background-color: #14162a;
+    -fx-border-color: transparent transparent #2a2d3e transparent;
+}
+#menuBar .label {
+    -fx-text-fill: #e8e2ff;
+    -fx-font-size: 14px;
+}
